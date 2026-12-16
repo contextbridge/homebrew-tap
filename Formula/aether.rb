@@ -1,19 +1,19 @@
 class Aether < Formula
   desc "CLI and ACP server for the Aether AI coding agent"
   homepage "https://github.com/contextbridge/aether"
-  version "0.10.15"
+  version "0.10.16"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/contextbridge/aether/releases/download/aether-agent-cli-v0.10.15/aether-agent-cli-aarch64-apple-darwin.tar.xz"
-    sha256 "d59234024a53e26007db34643b0a440e75ac5e3a6320b0c4ed1a5cc07137cdb5"
+    url "https://github.com/contextbridge/aether/releases/download/aether-agent-cli-v0.10.16/aether-agent-cli-aarch64-apple-darwin.tar.xz"
+    sha256 "4c0dd5b610a51db195e003edb79060ca9f39ea1ce35edeec86da0a476466db72"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/contextbridge/aether/releases/download/aether-agent-cli-v0.10.15/aether-agent-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "5e3bac5b55fa8dcc632717a8d3ca285bb912ec33137ce5bdc8aa9dd34a530234"
+      url "https://github.com/contextbridge/aether/releases/download/aether-agent-cli-v0.10.16/aether-agent-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "4f45a82dd0455d74ffbe9b4450df9b7aaee9716a2a613426b924c2f93b6a9637"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/contextbridge/aether/releases/download/aether-agent-cli-v0.10.15/aether-agent-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "5fb56b9a9e7a88f9c1352c49befdd9fdc5466e2c56d830895d559ca0474989e0"
+      url "https://github.com/contextbridge/aether/releases/download/aether-agent-cli-v0.10.16/aether-agent-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "5e0806b1f4313e4070f8993d0a35e42c4dce7281cea336099abaeb935079adbf"
     end
   end
   license "MIT"
